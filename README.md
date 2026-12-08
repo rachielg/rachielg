@@ -1,16 +1,38 @@
-## Hi there 👋
+# SauceDemo Manual QA Portfolio
 
-<!--
-**rachielg/rachielg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I designed and executed eight manual test cases for the SauceDemo purchase flow. The suite covers login, cart behavior, checkout validation, and order confirmation. It includes successful paths, invalid login, and a required-field boundary check.
 
-Here are some ideas to get you started:
+## Test scope
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Area | Checks |
+|---|---|
+| Login | Sign in with valid demo credentials. Verify that an invalid password shows an error and keeps the user on the login page. |
+| Cart | Add one backpack and verify the item and quantity. Remove it and verify the cart is empty. |
+| Checkout | Open checkout, continue with valid information, verify the Last Name required error, and complete the order. |
+
+## Test results
+
+**Browser(s) tested:** [Chrome]  
+**Execution date:** [12/8/2026]  
+**Result:** 8 passed, 0 failed, 0 blocked in the recorded run.
+
+No defects were observed during this run. The purchase flow met the smoke-test criteria in the recorded test environment. Any browser outside the recorded run still needs verification before cross-browser sign-off.
+
+## Boundary check
+
+In **TC-07**, I tested the empty side of the required Last Name field by leaving it at **0 characters** while entering a valid first name and ZIP. I expected a Last Name required error and the form to stay on **Checkout: Your Information**. The case passed.
+
+## Portfolio files
+
+| File | What it shows |
+|---|---|
+| [Test plan](./test-plan.md) | Scope, test environment, release blockers, and release criteria |
+| [Test cases](./test-cases.md) | Eight cases with starting states, test data, steps, and expected results |
+| [Execution report](./execution-report.md) | Actual results and pass, fail, or blocked status for each case |
+| [Sample defect report](./sample-defect-report.md) | A simulated defect with reproduction steps and expected versus actual results |
+
+## How to reproduce the run
+
+1. Open [SauceDemo](https://www.saucedemo.com/) and use the demo credentials shown on the login page.
+2. Open the [test cases](./test-cases.md) and set up the starting state for each case.
+3. Follow
