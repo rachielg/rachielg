@@ -12,8 +12,7 @@ I designed and executed eight manual test cases for the SauceDemo purchase flow.
 
 ## Test results
 
-**Browser(s) tested:** [Chrome]  
-**Execution date:** [12/8/2026]  
+I ran all eight test cases in Chrome. All eight passed, and I found no defects in the flows I tested. Cross-browser testing is still pending.
 **Result:** 8 passed, 0 failed, 0 blocked in the recorded run.
 
 No defects were observed during this run. The purchase flow met the smoke-test criteria in the recorded test environment. Any browser outside the recorded run still needs verification before cross-browser sign-off.
