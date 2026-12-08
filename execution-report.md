@@ -1,7 +1,7 @@
 # SauceDemo Execution Report
 
-**Execution date:** [Fill in]  
-**Browser and version:** [Fill in for the reported run]  
+**Execution date:** 12/8/2026  
+**Browser and version:** Chrome Version 158.0.8127.108 (Official Build) (arm64)
 **Reported result:** 8 passed, 0 failed, 0 blocked.
 
 | Case | Scenario | Reported status |
