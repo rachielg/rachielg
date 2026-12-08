@@ -14,6 +14,7 @@ I designed and executed eight manual test cases for the SauceDemo purchase flow.
 
 **Execution date:** December 8, 2026
 
+
 I ran all eight test cases in Chrome. All eight passed, and I found no defects in the flows I tested. Cross-browser testing is still pending.
 
 ## Boundary check
